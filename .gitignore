@@ -111,3 +111,6 @@ override.tf.json
 coverage/
 coverage.xml
 lcov.info
+
+# Local RAG database
+/ai-service/chroma_data/
