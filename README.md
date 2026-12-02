@@ -1,5 +1,9 @@
 # ChainSight — AI-Powered Supply Chain Intelligence
 
+
+<img width="1280" height="720" alt="1794779978646" src="https://github.com/user-attachments/assets/dff2ba88-7c9a-4ee3-ac1e-cfe6c34c2bf5" />
+
+
 > **An AI-assisted supply-chain investigation platform that combines operational data, company knowledge and human-governed recovery recommendations.**
 
 ChainSight is a portfolio project built around a practical supply-chain scenario: a supplier shipment is delayed, potentially affecting component availability, production orders and revenue commitments. The platform brings together a .NET business application, SQLite, Model Context Protocol (MCP), local Retrieval-Augmented Generation (RAG), Python and LangGraph to assemble an evidence-based investigation.
